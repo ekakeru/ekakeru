@@ -8648,9 +8648,9 @@ __metadata:
   linkType: hard
 
 "postgres@npm:^3.4.4":
-  version: 3.4.4
-  resolution: "postgres@npm:3.4.4"
-  checksum: 10c0/5c01a1501a1cb8851d981b1949bffd0a0a82ac5fd8453c410fdf4d6c0f91d01e69a42b30da2d08a77a00d6ddac0ea6ce58a1aa0dd6bd3f76e9220b1176bdfe60
+  version: 3.4.10
+  resolution: "postgres@npm:3.4.10"
+  checksum: 10c0/eae242057451e3f67bef2acb3e89525b0912403522a1eb56a9b0ae89465c06c1cfed6cd7e1f503c887e2f7673a495d1ce93f5c9093f55eae3b1b9d016ada9502
   languageName: node
   linkType: hard
 
